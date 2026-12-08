@@ -241,9 +241,13 @@ footer{padding:24px 0 36px;text-align:center;color:var(--muted);font-size:13px}
 <a class="link-chip" href="https://dribbble.com/dishadesignlab" target="_blank"><span class="icon">🏀</span><span><b>Dribbble</b><small>dribbble.com/dishadesignlab</small></span></a>
 <a class="link-chip" href="https://www.linkedin.com/in/disha-kholakia" target="_blank"><span class="icon">💼</span><span><b>LinkedIn</b><small>linkedin.com/in/disha-kholakia</small></span></a>
 </div><a class="coffee-btn" href="https://buymeacoffee.com/Dishakholakia08" target="_blank">☕ Buy Me A Coffee</a></div>
-</div><form action="https://formspree.io/f/dishadesignlab@gmail.com"
+</div><form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="52d1a480-a75f-4f81-82b7-5f7b0bc73249">
+  <input type="hidden" name="subject" value="New Client Message - Disha Design Lab">
+  <input type="hidden" name="from_name" value="Disha Design Lab Website">
+
   <input type="text" name="name" placeholder="Your Name *" required>
-  <input type="email" name="email" placeholder="Email *" required>
+  <input type="email" name="email" placeholder="Email / WhatsApp *" required>
   <select name="service">
     <option>Logo + Branding</option>
     <option>App / Website UI Design</option>
@@ -251,13 +255,8 @@ footer{padding:24px 0 36px;text-align:center;color:var(--muted);font-size:13px}
     <option>Other</option>
   </select>
   <textarea name="message" rows="3" placeholder="Tell me about your project..."></textarea>
-  
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://TUMHARA-USERNAME.github.io/TUMHARI-REPO/">
-  
   <button type="submit">Send Message →</button>
-</form>></div></div></section>
+</form></div></div></section>
 <footer><div class="container">© 2026 Disha Kholakia • Disha Design Lab • UI/UX Designer &amp; Data Analyst • Made with love in Mumbai, India</div></footer>
 <script>
 const heroWrap=document.getElementById('heroTilt');const heroScene=document.getElementById('heroScene');
