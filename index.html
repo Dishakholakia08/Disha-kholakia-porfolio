@@ -241,7 +241,20 @@ footer{padding:24px 0 36px;text-align:center;color:var(--muted);font-size:13px}
 <a class="link-chip" href="https://dribbble.com/dishadesignlab" target="_blank"><span class="icon">🏀</span><span><b>Dribbble</b><small>dribbble.com/dishadesignlab</small></span></a>
 <a class="link-chip" href="https://www.linkedin.com/in/disha-kholakia" target="_blank"><span class="icon">💼</span><span><b>LinkedIn</b><small>linkedin.com/in/disha-kholakia</small></span></a>
 </div><a class="coffee-btn" href="https://buymeacoffee.com/Dishakholakia08" target="_blank">☕ Buy Me A Coffee</a></div>
-</div><form class="contact-form" onsubmit="alert('Thank you! Disha will reply within 24 hours.');return false;"><input placeholder="Your Name *" required><input placeholder="Email / WhatsApp *" required><select><option>What do you need? - Select Service</option><option>Logo + Branding</option><option>App / Website UI Design</option><option>Data Dashboard</option><option>Other</option></select><textarea rows="3" placeholder="Tell me about your project..."></textarea><button>Send Message →</button><p style="font-size:12px;text-align:center;color:#888;margin-top:8px">Usually replies within 24 hours • No spam</p></form></div></div></section>
+</div><form class="contact-form" action="https://formspree.io/f/YOUR-ID-HERE" method="POST">
+  <input type="text" name="name" placeholder="Your Name *" required>
+  <input type="email" name="email" placeholder="Email / WhatsApp *" required>
+  <select name="service">
+    <option>What do you need? - Select Service</option>
+    <option>Logo + Branding</option>
+    <option>App / Website UI Design</option>
+    <option>Data Dashboard</option>
+    <option>Other</option>
+  </select>
+  <textarea name="message" rows="3" placeholder="Tell me about your project..."></textarea>
+  <button type="submit">Send Message →</button>
+  <p style="font-size:12px;text-align:center;color:#888;margin-top:8px">Usually replies within 24 hours • No spam</p>
+</form></div></div></section>
 <footer><div class="container">© 2026 Disha Kholakia • Disha Design Lab • UI/UX Designer &amp; Data Analyst • Made with love in Mumbai, India</div></footer>
 <script>
 const heroWrap=document.getElementById('heroTilt');const heroScene=document.getElementById('heroScene');
